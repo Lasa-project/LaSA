@@ -1,6 +1,6 @@
 # Dataset and Weight Manifest
 
-Datasets and model weights are not included in this repository. Download the original data from the official sources and run the scripts under `data_processing/` to build the annotations and preprocess the videos. Self-constructed annotations are released at [kclllllll/LaSA-annotations](https://huggingface.co/datasets/kclllllll/LaSA-annotations), and the main checkpoint at [kclllllll/LaSA](https://huggingface.co/kclllllll/LaSA). The layout expected by the training and evaluation scripts is listed below.
+Datasets and model weights are not included in this repository. Download the original data from the official sources and run the scripts under `data_processing/` to build the annotations and preprocess the videos. Self-constructed annotations are released at [LaSA-project/LaSA-annotations](https://huggingface.co/datasets/LaSA-project/LaSA-annotations), and the main checkpoint at [LaSA-project/LaSA](https://huggingface.co/LaSA-project/LaSA). The layout expected by the training and evaluation scripts is listed below.
 
 ## Model Weights
 
@@ -8,7 +8,7 @@ Datasets and model weights are not included in this repository. Download the ori
 | --- | --- |
 | `qwen3emb/checkpoint/` | [Qwen/Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) |
 | `viclip/ViClip-InternVid-10M-FLT.pth` | [OpenGVLab/ViCLIP](https://huggingface.co/OpenGVLab/ViCLIP) |
-| `weights/LaSA.pth` | Released LaSA checkpoint ([kclllllll/LaSA](https://huggingface.co/kclllllll/LaSA)) |
+| `weights/LaSA.pth` | Released LaSA checkpoint ([LaSA-project/LaSA](https://huggingface.co/LaSA-project/LaSA)) |
 | `ckpts/pretrain/LaSA_epoch*.pth`, `ckpts/msrvtt/LaSA_epoch*.pth` | Training outputs (written by the training scripts) |
 
 ## Pretraining Data
