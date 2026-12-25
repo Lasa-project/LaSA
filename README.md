@@ -33,7 +33,7 @@ Download the base models (paths overridable via `--qwen_model_path` / `--viclip_
 - `qwen3emb/checkpoint` — [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B)
 - `viclip/ViClip-InternVid-10M-FLT.pth` — [ViCLIP](https://huggingface.co/OpenGVLab/ViCLIP)
 
-Dataset layout is in [DATASETS.md](DATASETS.md); datasets and weights are not included in this repository. The released checkpoint (`weights/LaSA.pth`) and self-constructed annotations are available on HuggingFace: [kclllllll/LaSA](https://huggingface.co/kclllllll/LaSA) and [kclllllll/LaSA-annotations](https://huggingface.co/datasets/kclllllll/LaSA-annotations).
+Dataset layout is in [DATASETS.md](DATASETS.md); datasets and weights are not included in this repository. The released checkpoint (`weights/LaSA.pth`) and self-constructed annotations are available on HuggingFace: [LaSA-project/LaSA](https://huggingface.co/LaSA-project/LaSA) and [LaSA-project/LaSA-annotations](https://huggingface.co/datasets/LaSA-project/LaSA-annotations).
 
 ## Training
 
