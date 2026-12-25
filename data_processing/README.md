@@ -17,7 +17,7 @@ For a local OpenAI-compatible server, use `OPENAI_BASE_URL=http://HOST:PORT/v1` 
 
 ## Pretraining
 
-Sources: [LLaVA-Video-178K](https://huggingface.co/datasets/lmms-lab/LLaVA-Video-178K) (see [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT)) and [ActivityNet](https://activitynet.org/). Expected output layout: `data/pretrain/{pretrain_data.jsonl, 30_60_s_youtube_correct.jsonl, activitynet_query_correct.jsonl, continuetrain.jsonl, videos/}`.
+Sources: [LLaVA-Video-178K](https://huggingface.co/datasets/lmms-lab/LLaVA-Video-178K) (see [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT)) and [ActivityNet](https://huggingface.co/datasets/YimuWang/ActivityNet) (`v1-2_train.tar.gz.*`). Expected output layout: `data/pretrain/{pretrain_data.jsonl, 30_60_s_youtube_correct.jsonl, activitynet_query_correct.jsonl, continuetrain.jsonl, videos/}`.
 
 - **Caption to queries**: `pretrain.json_to_jsonl` → `pretrain.caption_to_query` → `pretrain.parse_queries`. Merge the two `0_30_s_*` outputs into `pretrain_data.jsonl` with `pretrain.merge_jsonl --dedupe_field id`.
 - **Video captioning**: `pretrain.video_description_api` (`--prompt concise|detailed|scene|long`) generates `name` / `caption` / `descriptions` records, which can be passed to `pretrain.caption_to_query` to build `30_60_s_youtube_correct.jsonl` and `activitynet_query_correct.jsonl`.
